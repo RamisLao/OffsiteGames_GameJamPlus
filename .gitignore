@@ -75,3 +75,7 @@ Thumbs.db.meta
 
 # Mac
 *.DS_Store
+
+# Odin Inspector (paid plugin, not redistributable)
+/[Aa]ssets/[Pp]lugins/Sirenix/
+/[Aa]ssets/[Pp]lugins/Sirenix.meta
